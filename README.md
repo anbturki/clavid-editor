@@ -28,11 +28,7 @@ Pictures show [Clavid Examples](https://github.com/anbturki/clavid-examples).
 ## Start
 
 ```bash
-git clone https://github.com/anbturki/clavid-editor.git
-cd clavid-editor
-bun install
-bun run build
-bun run start /path/to/my-videos
+bunx clavid-editor /path/to/my-videos
 ```
 
 Then open http://127.0.0.1:3940. Use `--port` to pick another port.
@@ -81,6 +77,12 @@ change those. Adding, splitting and dragging clips is not in the editor yet eith
 ## Development
 
 ```bash
+git clone https://github.com/anbturki/clavid-editor.git
+cd clavid-editor
+bun install
+bun run build
+bun run start /path/to/my-videos
+
 bun run dev        # rebuilds the pages when a file changes; reload to see it
 bun run typecheck
 bun run lint

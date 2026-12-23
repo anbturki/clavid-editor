@@ -12,15 +12,15 @@
     "prepublishOnly": "bun run build"
   },
   "dependencies": {
-    "clavid-engine": "github:anbturki/clavid-engine#efcb51d9b3c186165242fe196af0578aa6806b60",
-    "clavid-mcp": "github:anbturki/clavid-mcp#5004a2922607a0e70092254f8321425b7b78347d",
+    "clavid-engine": "^0.1.0",
+    "clavid-mcp": "^0.1.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@anbase/components": "./vendor/anbase-components-0.23.1.tgz",
-    "@anbase/hooks": "./vendor/anbase-hooks-0.4.0.tgz",
-    "@anbase/primitives": "./vendor/anbase-primitives-0.2.3.tgz",
-    "@anbase/ui": "./vendor/anbase-ui-0.13.1.tgz",
+    "@anbase/components": "0.23.1",
+    "@anbase/hooks": "0.4.0",
+    "@anbase/primitives": "0.2.3",
+    "@anbase/ui": "0.13.1",
     "@biomejs/biome": "2.4.13",
     "@fontsource-variable/geist-mono": "^5.3.1",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
@@ -43,12 +43,6 @@
     "tailwindcss": "^4.3.5",
     "typescript": "~7.1.2",
     "vite": "^8.4.5"
-  },
-  "overrides": {
-    "@anbase/ui": "file:./vendor/anbase-ui-0.13.1.tgz",
-    "@anbase/primitives": "file:./vendor/anbase-primitives-0.2.3.tgz",
-    "@anbase/hooks": "file:./vendor/anbase-hooks-0.4.0.tgz",
-    "@anbase/components": "file:./vendor/anbase-components-0.23.1.tgz"
   },
   "license": "Apache-2.0",
   "description": "Video your AI agent can edit. A local video editor for a folder of videos, shared with your agent.",

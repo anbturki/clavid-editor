@@ -5,15 +5,15 @@
     "": {
       "name": "clavid-editor",
       "dependencies": {
-        "clavid-engine": "github:anbturki/clavid-engine#efcb51d9b3c186165242fe196af0578aa6806b60",
-        "clavid-mcp": "github:anbturki/clavid-mcp#5004a2922607a0e70092254f8321425b7b78347d",
+        "clavid-engine": "^0.1.0",
+        "clavid-mcp": "^0.1.0",
         "zod": "^4.6.5",
       },
       "devDependencies": {
-        "@anbase/components": "./vendor/anbase-components-0.23.1.tgz",
-        "@anbase/hooks": "./vendor/anbase-hooks-0.4.0.tgz",
-        "@anbase/primitives": "./vendor/anbase-primitives-0.2.3.tgz",
-        "@anbase/ui": "./vendor/anbase-ui-0.13.1.tgz",
+        "@anbase/components": "0.23.1",
+        "@anbase/hooks": "0.4.0",
+        "@anbase/primitives": "0.2.3",
+        "@anbase/ui": "0.13.1",
         "@biomejs/biome": "2.4.13",
         "@fontsource-variable/geist-mono": "^5.3.1",
         "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
@@ -39,20 +39,14 @@
       },
     },
   },
-  "overrides": {
-    "@anbase/components": "file:./vendor/anbase-components-0.23.1.tgz",
-    "@anbase/hooks": "file:./vendor/anbase-hooks-0.4.0.tgz",
-    "@anbase/primitives": "file:./vendor/anbase-primitives-0.2.3.tgz",
-    "@anbase/ui": "file:./vendor/anbase-ui-0.13.1.tgz",
-  },
   "packages": {
-    "@anbase/components": ["@anbase/components@./vendor/anbase-components-0.23.1.tgz", { "dependencies": { "@anbase/hooks": "0.4.0", "@anbase/primitives": "0.2.3", "@anbase/ui": "0.13.1", "class-variance-authority": "0.7.1" }, "peerDependencies": { "input-otp": "^1.5.0", "lucide-react": "^1", "next-themes": "^0.4.6", "react": "^19", "react-dom": "^19", "react-resizable-panels": "^4.13.2", "recharts": "^3.10.1", "sonner": "^2.0.8", "streamdown": "^2.7.0" }, "optionalPeers": ["input-otp", "react-resizable-panels", "recharts", "sonner", "streamdown"] }, "sha512-iLTQ9cwcbNWJpNwuGHMjo3YrnP2FO/2K17SQaThFXneCQl7uDWsDxPBlLpQRmFI/1fWE4w0+19oGMTBUF8WR8A=="],
+    "@anbase/components": ["@anbase/components@0.23.1", "", { "dependencies": { "@anbase/hooks": "0.4.0", "@anbase/primitives": "0.2.3", "@anbase/ui": "0.13.1", "class-variance-authority": "0.7.1" }, "peerDependencies": { "input-otp": "^1.5.0", "lucide-react": "^1", "next-themes": "^0.4.6", "react": "^19", "react-dom": "^19", "react-resizable-panels": "^4.13.2", "recharts": "^3.10.1", "sonner": "^2.0.8", "streamdown": "^2.7.0" }, "optionalPeers": ["input-otp", "react-resizable-panels", "recharts", "sonner", "streamdown"] }, "sha512-iLTQ9cwcbNWJpNwuGHMjo3YrnP2FO/2K17SQaThFXneCQl7uDWsDxPBlLpQRmFI/1fWE4w0+19oGMTBUF8WR8A=="],
 
-    "@anbase/hooks": ["@anbase/hooks@./vendor/anbase-hooks-0.4.0.tgz", { "peerDependencies": { "react": "^19" } }, "sha512-m5LqZrH/CyEmvoUgmU5D9XSZjd5reEE9LoaHWr5iGxBZYk1fW/X4VzfyVatFyjltFMAAqrUAyURo8rAgvwOtLA=="],
+    "@anbase/hooks": ["@anbase/hooks@0.4.0", "", { "peerDependencies": { "react": "^19" } }, "sha512-m5LqZrH/CyEmvoUgmU5D9XSZjd5reEE9LoaHWr5iGxBZYk1fW/X4VzfyVatFyjltFMAAqrUAyURo8rAgvwOtLA=="],
 
-    "@anbase/primitives": ["@anbase/primitives@./vendor/anbase-primitives-0.2.3.tgz", { "dependencies": { "@anbase/ui": "0.13.1" }, "peerDependencies": { "radix-ui": "^1.6.7", "react": "^19", "react-dom": "^19" } }, "sha512-2GLz3CYb92GflVOVpTdo3xY7KBmYXRkuW9zw04yC1VH0nXGXC6Zi+tjFoIbdZLWVFoXTWQ108OS05wAC+qB/7Q=="],
+    "@anbase/primitives": ["@anbase/primitives@0.2.3", "", { "dependencies": { "@anbase/ui": "0.13.1" }, "peerDependencies": { "radix-ui": "^1.6.7", "react": "^19", "react-dom": "^19" } }, "sha512-2GLz3CYb92GflVOVpTdo3xY7KBmYXRkuW9zw04yC1VH0nXGXC6Zi+tjFoIbdZLWVFoXTWQ108OS05wAC+qB/7Q=="],
 
-    "@anbase/ui": ["@anbase/ui@./vendor/anbase-ui-0.13.1.tgz", { "dependencies": { "clsx": "2.1.1", "tailwind-merge": "^3.7.0" } }, "sha512-zsW7EOmJio2TgOXC28vsIKj7KRbvcjjLNWAbqKGxI8T0KoWK5J3vEFWHESD+hx5QUM7NTWe32DRz+npzFYM0cQ=="],
+    "@anbase/ui": ["@anbase/ui@0.13.1", "", { "dependencies": { "clsx": "2.1.1", "tailwind-merge": "^3.7.0" } }, "sha512-zsW7EOmJio2TgOXC28vsIKj7KRbvcjjLNWAbqKGxI8T0KoWK5J3vEFWHESD+hx5QUM7NTWe32DRz+npzFYM0cQ=="],
 
     "@biomejs/biome": ["@biomejs/biome@2.4.13", "", { "optionalDependencies": { "@biomejs/cli-darwin-arm64": "2.4.13", "@biomejs/cli-darwin-x64": "2.4.13", "@biomejs/cli-linux-arm64": "2.4.13", "@biomejs/cli-linux-arm64-musl": "2.4.13", "@biomejs/cli-linux-x64": "2.4.13", "@biomejs/cli-linux-x64-musl": "2.4.13", "@biomejs/cli-win32-arm64": "2.4.13", "@biomejs/cli-win32-x64": "2.4.13" }, "bin": { "biome": "bin/biome" } }, "sha512-gLXOwkOBBg0tr7bDsqlkIh4uFeKuMjxvqsrb1Tukww1iDmHcfr4Uu8MoQxp0Rcte+69+osRNWXwHsu/zxT6XqA=="],
 
@@ -346,9 +340,9 @@
 
     "class-variance-authority": ["class-variance-authority@0.7.1", "", { "dependencies": { "clsx": "^2.1.1" } }, "sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg=="],
 
-    "clavid-engine": ["clavid-engine@github:anbturki/clavid-engine#efcb51d", { "dependencies": { "@react-native/normalize-colors": "0.87.1", "playwright-core": "1.63.0", "react": "19.2.3", "react-dom": "19.2.3", "svg-path-commander": "2.4.3", "zod": "^4.6.5" }, "bin": { "clavid-engine": "src/cli.ts" } }, "anbturki-clavid-engine-efcb51d", "sha512-pWo0beryx4zZNhe3TXJF9+GAE2kvKEuFtZlZj1Fye2PVulzPz870ZgCZtP50EXcO5lg94RgIvbZVbPkKhQ3HAg=="],
+    "clavid-engine": ["clavid-engine@0.1.0", "", { "dependencies": { "@react-native/normalize-colors": "0.87.1", "playwright-core": "1.63.0", "react": "19.2.3", "react-dom": "19.2.3", "svg-path-commander": "2.4.3", "zod": "^4.6.5" }, "bin": { "clavid-engine": "src/cli.ts" } }, "sha512-sBb7QrsvMJXS+ZKKvDfjh0kvlnf1eUKHXSb2CZv04QeA1bY85nxzbJ/5+N5jsd0XKj0BvMznmSC2RU/CRB0TSA=="],
 
-    "clavid-mcp": ["clavid-mcp@github:anbturki/clavid-mcp#5004a29", { "dependencies": { "@modelcontextprotocol/server": "^2.3.0", "clavid-engine": "github:anbturki/clavid-engine#efcb51d9b3c186165242fe196af0578aa6806b60", "zod": "^4.6.5" }, "bin": { "clavid-mcp": "src/cli.ts" } }, "anbturki-clavid-mcp-5004a29", "sha512-mSF8U0kSga038dL7XIQXcN/r9PLLcK95+257zcEgNdNUaL5t0WTbMsqfD1M/OTs9CzxNz/pPYm2RSKLhPP37Lw=="],
+    "clavid-mcp": ["clavid-mcp@0.1.0", "", { "dependencies": { "@modelcontextprotocol/server": "^2.3.0", "clavid-engine": "^0.1.0", "zod": "^4.6.5" }, "bin": { "clavid-mcp": "src/cli.ts" } }, "sha512-Dyv4qiFwNbNTLthFVtvJyywWm7/yDTKo6EbBGG8vppwFeIrZCK86yRXyVufVw7jjdwFZCXMMf9ZqUUjdqORErQ=="],
 
     "clsx": ["clsx@2.1.1", "", {}, "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="],
 
@@ -469,8 +463,6 @@
     "@tailwindcss/oxide-wasm32-wasi/@tybys/wasm-util": ["@tybys/wasm-util@0.10.5", "", { "dependencies": { "tslib": "^2.4.0" }, "bundled": true }, "sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA=="],
 
     "@tailwindcss/oxide-wasm32-wasi/tslib": ["tslib@2.9.1", "", { "bundled": true }, "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="],
-
-    "bun-types/undici-types": ["undici-types@8.14.1", "", {}, "sha512-yzyRonQ9qjBl2nyeY0t5/7K6j54Liqfi7zPRCn+GH1a+sIAUG+PMatjpIeKyZKgphmKmvtl5nX7xa3J6RJMqgQ=="],
 
     "clavid-engine/react": ["react@19.2.3", "", {}, "sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA=="],
 
